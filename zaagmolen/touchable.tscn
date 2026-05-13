@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b0gycsp6ye1qp"]
+
+[ext_resource type="Script" uid="uid://d2lxvwtc1qb4n" path="res://touchable.gd" id="1_o2aqf"]
+
+[node name="touchable" type="Area2D" unique_id=1011016853]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_o2aqf")

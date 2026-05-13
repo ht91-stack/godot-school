@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bioauwwe6e2yj"]
+
+[ext_resource type="Script" uid="uid://b6tfx1jyrq1vp" path="res://you.gd" id="1_skbl7"]
+[ext_resource type="Texture2D" uid="uid://cnh0ipx3wruon" path="res://pixil-frame-0.png" id="2_dxxfp"]
+[ext_resource type="Texture2D" uid="uid://b6l1um0lxc6ta" path="res://pixil-frame-0 (1).png" id="3_dcjcb"]
+[ext_resource type="Texture2D" uid="uid://bled7qwqyknot" path="res://pixil-frame-0 (2).png" id="4_qd30h"]
+[ext_resource type="Texture2D" uid="uid://bacnd2syvou77" path="res://pixil-frame-0 (3).png" id="5_xtvb3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qkg3j"]
+radius = 16.0
+height = 48.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vbra8"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"Hit?",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dxxfp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dcjcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qd30h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xtvb3")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 1.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="you" type="CharacterBody2D" unique_id=2091995309]
+script = ExtResource("1_skbl7")
+
+[node name="You can touch with this" type="CollisionShape2D" parent="." unique_id=1550959534]
+position = Vector2(24, 16)
+shape = SubResource("CapsuleShape2D_qkg3j")
+
+[node name="concept" type="AnimatedSprite2D" parent="." unique_id=809620438]
+position = Vector2(32, 16)
+scale = Vector2(0.54687494, 0.5)
+sprite_frames = SubResource("SpriteFrames_vbra8")
+animation = &"idle"
+autoplay = "idle"
